@@ -1,0 +1,11 @@
+.bg-color{
+    background-color: #FFEFEF;
+}
+.btn-color{
+    background: linear-gradient(to right, #9796F0 , #FBC7D4);
+}
+.nav-right d-flex justify-content-end{
+    position: fixed;
+    width: 50px;
+
+}
